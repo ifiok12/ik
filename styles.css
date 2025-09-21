@@ -1,0 +1,22 @@
+
+body {
+  margin: 0;
+  padding: 0;
+  background: #fff;
+  font-family: Arial, sans-serif;
+}
+
+.website-screenshot {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow-x: hidden; 
+}
+
+.website-screenshot img {
+  width: 100%;
+  height: auto;      
+  max-width: 1600px; 
+  display: block;
+}
